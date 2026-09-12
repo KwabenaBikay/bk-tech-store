@@ -478,51 +478,15 @@ a {
 /* Footer Bottom */
 .footer-bottom {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
+    text-align: center;
     font-size: 0.85rem;
     color: #94A3B8;
 }
 
 .footer-copy strong {
     color: #E2E8F0;
-}
-
-.heart-icon {
-    display: inline-block;
-    color: #EF4444;
-    animation: heartBeat 1.8s infinite;
-}
-
-@keyframes heartBeat {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.15); }
-}
-
-.payment-methods {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.pay-badge {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 5px 12px;
-    border-radius: 30px;
-    font-size: 0.76rem;
-    font-weight: 600;
-    color: #CBD5E1;
-    letter-spacing: 0.02em;
-    transition: border-color 0.25s ease;
-}
-
-.pay-badge:hover {
-    border-color: var(--brand-primary);
-    color: #FFFFFF;
 }
 
 /* Responsive Styles */
@@ -582,16 +546,6 @@ a {
 
     .footer-brand-col {
         grid-column: span 1;
-    }
-
-    .footer-bottom {
-        flex-direction: column;
-        text-align: center;
-        gap: 16px;
-    }
-
-    .payment-methods {
-        justify-content: center;
     }
 }
 
