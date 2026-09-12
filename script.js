@@ -249,5 +249,17 @@ function setupEventListeners() {
     checkoutForm.addEventListener('submit', handleCheckout);
 }
 
+// --- Newsletter Subscription ---
+function handleNewsletter(e) {
+    e.preventDefault();
+    const emailInput = document.getElementById('newsletter-email');
+    const email = emailInput ? emailInput.value.trim() : '';
+
+    if (email) {
+        alert(`🎉 Thank you for subscribing to BK-Tech (${email})! Check your inbox soon for exclusive gadget deals and discounts.`);
+        if (emailInput) emailInput.value = '';
+    }
+}
+
 // Start the application!
 init();
